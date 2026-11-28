@@ -10,4 +10,4 @@
 | 6 | Погоня | @bugaggga | — |
 | 7 | Клад | @IOMOIO-hub | — |
 | 8 | Дележ | @polya-krupina | — |
-| 9 | Возвращение | @AMekhrza | — |
+| 9 | Возвращение | @AMekhrza | готово |
