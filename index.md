@@ -10,7 +10,7 @@
 | 3 | Дождь | @elhates13 | — |
 | 4 | Лоурайдер | @var1etas | — |
 | 5 | Столб | @MikhailZhuravlevUrFU | — |
-| 6 | Сок | @DashaKukartseva | — |
+| 6 | Сок | @DashaKukartseva | готово |
 | 7 | Ремонт | @Mavrussia | — |
 | 8 | Финал | @amorfix | — |
 | 9 | Эпилог | @firesiemens | — |
