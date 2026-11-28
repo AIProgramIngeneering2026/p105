@@ -9,7 +9,7 @@
 | 2 | Бал на Крэншоу | @IvanZonov | — |
 | 3 | Дождь | @elhates13 | — |
 | 4 | Лоурайдер | @var1etas | — |
-| 5 | Столб | @MikhailZhuravlevUrFU | — |
+| 5 | Столб | @MikhailZhuravlevUrFU | готово |
 | 6 | Сок | @DashaKukartseva | — |
 | 7 | Ремонт | @Mavrussia | — |
 | 8 | Финал | @amorfix | — |
